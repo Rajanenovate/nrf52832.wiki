@@ -17,5 +17,5 @@ Step 4. Click on **Segger [your DK serial number]**, the details will open
 Step 5. Click on **Program SoftDevice** tab.  
 Step 6. Browse you SoftDevice `.hex` file form your SDK. SoftDevice will be in `<SDK root directory>\components\softdevice`
 Here you will see list of the directory. For details information (visit)[http://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.softdevices51%2Fdita%2Fnrf51%2Fsoftdevices.html]  
-For example, choose `<SDK root directory>\components\softdevice\s132\hex\s132_nrf52_6.1.0_softdevice.hex`   
+For example, select `.hex` file from `<SDK root directory>\components\softdevice\s132\hex\s132_nrf52_6.1.0_softdevice.hex`   
 Step 7. Now it's time to program SoftDevice. Click on the `Program` button and wait for complete.  
